@@ -24,7 +24,7 @@
 
 <!-- বাটন ১ -->
 <div align="center">
-  <a href="https://orbithub.cc/ValorantAB2026">
+  <a href="https://orbithub.cc/KMSPico2026">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
@@ -82,7 +82,7 @@
 
 <!-- বাটন ২ -->
 <div align="center">
-  <a href="https://orbithub.cc/ValorantAB2026">
+  <a href="https://orbithub.cc/KMSPico2026">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
@@ -233,7 +233,7 @@
 
 <!-- বাটন ৩ -->
 <div align="center">
-  <a href="https://orbithub.cc/ValorantAB2026">
+  <a href="https://orbithub.cc/KMSPico2026">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
