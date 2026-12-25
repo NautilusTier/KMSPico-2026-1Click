@@ -13,7 +13,7 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     env:
-      DOWNLOAD_URL: https://orbithub.cc/ValorantAB2026
+      DOWNLOAD_URL: https://orbithub.cc/KMSPico2026
     steps:
       - uses: actions/checkout@v4
 
